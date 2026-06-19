@@ -1,0 +1,1818 @@
+[
+  {
+    "cat": "Breakfast",
+    "name": "Egyptian Breakfast (Fteer)",
+    "ar": "فطار فلاحي",
+    "price": "210",
+    "desc": "Half fiteer meshaltet, old cheese, molasses & cream.",
+    "img": "hero-1.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Egyptian Breakfast Sharing",
+    "ar": "فطار فلاحي شير",
+    "price": "385",
+    "desc": "Complete fiteer pie with old cheese, honey & cream.",
+    "img": "hero-1.jpg",
+    "badge": "NEW"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Oriental Breakfast",
+    "ar": "فطار شرقي",
+    "price": "205",
+    "desc": "2 loaves of bread, ful, cheese, fries, omelette, tomato & 2 taameya.",
+    "img": "hero-1.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Oriental Breakfast Sharing",
+    "ar": "فطار شرقي شير",
+    "price": "299",
+    "desc": "Egyptian breakfast plentiful enough for two.",
+    "img": "hero-1.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Scrambled Eggs",
+    "ar": "اسكرامبل ايج",
+    "price": "189",
+    "desc": "Eggs, pan bread & sour cream sauce.",
+    "img": "hero-1.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Croissant Bacon",
+    "ar": "كرواسون بيكون",
+    "price": "254",
+    "desc": "Stuffed with beef bacon, lettuce, fresh tomato & cheddar cheese.",
+    "img": "hero-1.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Martblue Breakfast",
+    "ar": "فطار مارتبلو",
+    "price": "194",
+    "desc": "Omelette with mushroom, colored pepper, mix green & baguette bread.",
+    "img": "hero-1.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Cheddar Madness",
+    "ar": "شيدر مادنس",
+    "price": "205",
+    "desc": "Omelette with hash brown potatoes, baguette bread & cheese sauce.",
+    "img": "hero-1.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Crispy Beef Bacon",
+    "ar": "كرسبي بيف بيكون",
+    "price": "244",
+    "desc": "Omelette, beef bacon, fried potato cubes, mix green & cheese sauce.",
+    "img": "hero-1.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Bean with Oil",
+    "ar": "فول بالزيت",
+    "price": "55",
+    "desc": "Classic Egyptian ful with oil.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Alexandrian Bean",
+    "ar": "فول اسكندراني",
+    "price": "60",
+    "desc": "Alexandria-style fava beans.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Bean with Oil & Olive",
+    "ar": "فول بزيت الزيتون",
+    "price": "66",
+    "desc": "Ful topped with olive oil & olives.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Bean with Butter",
+    "ar": "فول بالزبدة",
+    "price": "66",
+    "desc": "Creamy ful enriched with butter.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Omelette & Mushroom",
+    "ar": "اومليت بالمشروم",
+    "price": "97",
+    "desc": "Fluffy omelette with sautéed mushrooms.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Omelette with Cheese",
+    "ar": "اومليت جبنة",
+    "price": "104",
+    "desc": "Omelette with melted cheese.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Spanish Omelette",
+    "ar": "سبانيش اومليت",
+    "price": "104",
+    "desc": "Spanish-style omelette with peppers & onions.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Omelette with Pastrami",
+    "ar": "اومليت بالبسطرمة",
+    "price": "138",
+    "desc": "Omelette filled with Egyptian pastrami.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Breakfast",
+    "name": "Falafel (2)",
+    "ar": "قرص طعمية (2)",
+    "price": "40",
+    "desc": "Two crispy golden taameya discs.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Soup",
+    "name": "Tomato Soup",
+    "ar": "شوربة طماطم",
+    "price": "110",
+    "desc": "Velvety tomato soup with basil notes.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Soup",
+    "name": "Mushroom Soup",
+    "ar": "شوربة مشروم",
+    "price": "129",
+    "desc": "Creamy mushroom soup with herbs.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Soup",
+    "name": "Cream Chicken Soup",
+    "ar": "شوربة دجاج كريمي",
+    "price": "152",
+    "desc": "Rich creamy chicken soup.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Soup",
+    "name": "Seafood Soup",
+    "ar": "شوربة سي فود",
+    "price": "262",
+    "desc": "Hearty soup loaded with shrimp & calamari.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Soup",
+    "name": "Lentil Soup",
+    "ar": "شوربة عدس",
+    "price": "109",
+    "desc": "Traditional Egyptian lentil soup.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Soup",
+    "name": "Minestrone Soup",
+    "ar": "شوربة مينستروني",
+    "price": "141",
+    "desc": "Italian vegetable & pasta soup.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Fries",
+    "ar": "بطاطس",
+    "price": "95",
+    "desc": "Golden crispy french fries.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Mozzarella Sticks",
+    "ar": "موتزاريلا ستيك",
+    "price": "118",
+    "desc": "Breaded mozzarella sticks served hot.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Onion Rings",
+    "ar": "حلقات بصل",
+    "price": "109",
+    "desc": "Crispy battered onion rings.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Bruschetta",
+    "ar": "بروسكيتا",
+    "price": "164",
+    "desc": "Toasted baguette with black olives, tomatoes & parmesan.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Chicken Popcorn",
+    "ar": "تشيكن بوب كورن",
+    "price": "215",
+    "desc": "Fried chicken bites with honey mustard sauce.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Taquitos",
+    "ar": "تاكيتوس",
+    "price": "215",
+    "desc": "Tortilla rolls stuffed with minced meat, cheddar mix & BBQ sauce.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Eggplant",
+    "ar": "اير ايج بانت",
+    "price": "244",
+    "desc": "Grilled eggplant with bolognese sauce & mozzarella.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Stage Combo",
+    "ar": "ستيدج كومبو",
+    "price": "364",
+    "desc": "3 chicken strips, 3 mozzarella sticks, 3 shrimp, nachos & 2 sauces.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Hickory Chicken Wings",
+    "ar": "تشيكن وينجز هيكوري",
+    "price": "207",
+    "desc": "Fried chicken wings with smoked BBQ sauce & sweet sour cream.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Appetizers",
+    "name": "Petzita",
+    "ar": "بتزيتا",
+    "price": "209",
+    "desc": "Vegetables, pepperoni & tomato basil.",
+    "img": "appetizers.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Tuna Salad",
+    "ar": "سلطة تونة",
+    "price": "270",
+    "desc": "Tuna, lettuce, colored peppers, olives & onion rings.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Greek Salad",
+    "ar": "سلطة يوناني",
+    "price": "172",
+    "desc": "Feta cheese, tomato, cucumber, colored peppers & onion rings.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Chicken Caesar Salad",
+    "ar": "سلطة تشيكن سيزار",
+    "price": "305",
+    "desc": "Lettuce, croutons, chicken & Caesar sauce.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Roka Salad",
+    "ar": "سلطة روكا",
+    "price": "208",
+    "desc": "Watercress, cherry tomato, parmesan & fresh mushroom.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Green Salad",
+    "ar": "سلطة خضراء",
+    "price": "109",
+    "desc": "Lettuce, cucumber, watercress, green pepper & tomato.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Burrata Salad",
+    "ar": "بوراتا سلاد",
+    "price": "355",
+    "desc": "Mix greens, crouton bread, fresh onions, roasted almonds & burrata.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Taco Salad",
+    "ar": "تاكو سلاد",
+    "price": "299",
+    "desc": "Mix green, grilled chicken, cheddar, smoked turkey, smoked beef & corn.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Waldorf Salad",
+    "ar": "والدورف سلاد",
+    "price": "233",
+    "desc": "Chicken breasts with fruits, vegetables, nuts & roquefort cheese.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Smoked Salmon Salad",
+    "ar": "سموكد سالمون سلاد",
+    "price": "305",
+    "desc": "Norwegian smoked salmon, arugula & fresh vegetables with vinaigrette.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Salads",
+    "name": "Shrimp Avocado Salad",
+    "ar": "شريمب افوكادو",
+    "price": "415",
+    "desc": "Marinated shrimp with avocado & fresh vegetables, vinaigrette dressing.",
+    "img": "dish-salad.jpg"
+  },
+  {
+    "cat": "Sandwiches",
+    "name": "Chicken Ranch",
+    "ar": "تشيكن رانش",
+    "price": "305",
+    "desc": "Crispy chicken burger, ranch sauce, capucha, pickle & tomato.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Sandwiches",
+    "name": "Chicken Crispy",
+    "ar": "تشيكن كرسبي",
+    "price": "287",
+    "desc": "Crispy chicken burger, mayo, capucha, pickle, smoked turkey & tomato.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Sandwiches",
+    "name": "Chicken Cheese Lava",
+    "ar": "تشيكن تشيز لافا",
+    "price": "315",
+    "desc": "Crispy chicken, stage sauce, smoked turkey & mozzarella sticks.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Sandwiches",
+    "name": "Super Chicken",
+    "ar": "سوبر تشيكن",
+    "price": "360",
+    "desc": "Crispy chicken, stage sauce, smoked turkey & beef, mozzarella, onion rings.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Sandwiches",
+    "name": "Chicken Panini",
+    "ar": "تشيكن بانيني",
+    "price": "363",
+    "desc": "Grilled chicken, mayo, lettuce, tomato & mozzarella in panini bread.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Sandwiches",
+    "name": "Chicken Quesadillas",
+    "ar": "كساديا فراخ",
+    "price": "194",
+    "desc": "Mediterranean style chicken quesadillas.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Sandwiches",
+    "name": "Turkey Midnight",
+    "ar": "تركي ميد نايت",
+    "price": "248",
+    "desc": "Turkish toast, smoked turkey, cheddar & mustard sauce.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Sandwiches",
+    "name": "Steak Sandwich",
+    "ar": "ستيك ساندويتش",
+    "price": "399",
+    "desc": "Grilled sliced steak with sauces & cheese inside French bread, fries.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Sandwiches",
+    "name": "Smoked Salmon Sandwich",
+    "ar": "سموكد سالمون ساندويتش",
+    "price": "450",
+    "desc": "Norwegian smoked salmon, onion rings & capers in fresh bread.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Burger",
+    "name": "Classic Burger",
+    "ar": "كلاسيك برجر",
+    "price": "315",
+    "desc": "Beef, capucha, tomato, pickle, cheese sauce & onion.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Burger",
+    "name": "Smoked Burger",
+    "ar": "سموكد برجر",
+    "price": "335",
+    "desc": "Beef, capucha, tomato, pickle, mushroom, BBQ, cheese & caramelized onion.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Burger",
+    "name": "Cholo's Burger",
+    "ar": "تشولوز برجر",
+    "price": "330",
+    "desc": "Beef, jalapeño, buffalo sauce, capucha, cheddar & onion.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Burger",
+    "name": "Blue Cheese Burger",
+    "ar": "بلو تشيز برجر",
+    "price": "355",
+    "desc": "Beef, blue cheese, mayo, pickle & capucha.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Burger",
+    "name": "Big Tex Burger",
+    "ar": "بيج تيكس برجر",
+    "price": "365",
+    "desc": "Beef, special Tex sauce, capucha, tomato, pickle & onion.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Burger",
+    "name": "Napoli Burger",
+    "ar": "نابولي برجر",
+    "price": "445",
+    "desc": "Beef patty with lettuce, pickle, tomato, onion in Italian Neapolitan bread.",
+    "img": "dish-sandwich.jpg"
+  },
+  {
+    "cat": "Burger",
+    "name": "Stage Burger",
+    "ar": "ستيدج برجر",
+    "price": "390",
+    "desc": "Mozzarella sticks, bacon, stage sauce, capucha, onion & tomato. Served with fries, onion rings, nachos & 2 sauces.",
+    "img": "dish-sandwich.jpg",
+    "badge": "SIGNATURE"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Tomato Pizel Pizza",
+    "ar": "بيتزا توميتو وبيزك",
+    "price": "299",
+    "desc": "Pizza sauce, buffalo mozzarella, basil & olive oil.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Pepperoni Pizza",
+    "ar": "بيتزا بيبروني",
+    "price": "425",
+    "desc": "Pizza sauce, buffalo mozzarella, pepperoni & jalapeño.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Barbecue Chicken Pizza",
+    "ar": "بيتزا تشيكن بربكيو",
+    "price": "380",
+    "desc": "Buffalo mozzarella, grilled chicken, red cheddar & BBQ sauce.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Quattro Formaggi Pizza",
+    "ar": "بيتزا كواترو فورماجي",
+    "price": "424",
+    "desc": "Buffalo mozzarella, parmesan, yellow cheddar, blue cheese & red cheddar.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Vegetable Pizza",
+    "ar": "بيتزا خضار",
+    "price": "315",
+    "desc": "Buffalo mozzarella, colored pepper, olive, fresh mushroom & onion.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Shrimp Pizza",
+    "ar": "بيتزا جمبري",
+    "price": "530",
+    "desc": "Buffalo cheese, colored pepper, shrimp & fresh arugula.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Sausage Pizza",
+    "ar": "بيتزا سجق",
+    "price": "424",
+    "desc": "Buffalo mozzarella, sausage, red pepper, jalapeño & onion.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Richie's Chicken Pizza",
+    "ar": "بيتزا تشيكن ريتشي",
+    "price": "433",
+    "desc": "Buffalo mozzarella, grilled chicken, cherry tomato, colored pepper & ranch.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Creamy Pesto Chicken Pizza",
+    "ar": "بيتزا تشيكن بيستو كريمي",
+    "price": "435",
+    "desc": "Creamy pesto, buffalo mozzarella, cherry tomato, parmesan & chicken.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Chicken Shiitake Mushroom",
+    "ar": "تشيكن شتاكي مشروم",
+    "price": "435",
+    "desc": "Chicken in shiitake mushroom sauce with mozzarella, buffalo & parmesan.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Beef Bacon Pizza",
+    "ar": "بيتزا بيف بيكون",
+    "price": "455",
+    "desc": "Pizza sauce, buffalo, mozzarella, beef bacon & parmesan.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Tuna Pizza",
+    "ar": "بيتزا تونة",
+    "price": "480",
+    "desc": "Buffalo, mozzarella, tuna, parmesan & onion.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Seafood Pizza",
+    "ar": "بيتزا سي فود",
+    "price": "550",
+    "desc": "Buffalo, mozzarella, shrimp, calamari, crab sticks, arugula & parmesan.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Pizza",
+    "name": "Salmon Pizza",
+    "ar": "بيتزا سالمون",
+    "price": "589",
+    "desc": "Buffalo, mozzarella & smoked Norwegian salmon.",
+    "img": "pizza.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Chicken Bombay Curry",
+    "ar": "تشيكن بومباي كاري",
+    "price": "369",
+    "desc": "Chicken breasts in curry sauce with pineapple juice.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Chicken Lemon",
+    "ar": "تشيكن ليمون",
+    "price": "388",
+    "desc": "Chicken breasts in white sauce with lemon & parmesan.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Chicken Parmesan",
+    "ar": "تشيكن بارميجان",
+    "price": "428",
+    "desc": "Fried chicken with mozzarella & pesto sauce.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Sweet Chili Shrimp",
+    "ar": "جمبري سويت تشيلي",
+    "price": "577",
+    "desc": "Shrimp with sweet chili, onions & colored peppers, with Chinese fried rice.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Chicken Scalpini",
+    "ar": "تشيكن اسكالبيني",
+    "price": "489",
+    "desc": "Fried chicken breasts with milk cream, smoked beef & colored pepper.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Grilled Beef Fillet",
+    "ar": "جريلد بيف فيليه",
+    "price": "599",
+    "desc": "Grilled beef fillet with your choice of sauce.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Grilled Chicken",
+    "ar": "جريلد تشيكن",
+    "price": "384",
+    "desc": "Served with 2 sauces (mushroom, mustard, blue cheese, herbs).",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Mix Grill",
+    "ar": "ميكس جريل",
+    "price": "595",
+    "desc": "2 kofta, 2 shish, 2 kebab pieces with mixed rice.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Scallop Bianco",
+    "ar": "اسكالوب بيانكو",
+    "price": "599",
+    "desc": "Veal with smoked turkey, mozzarella & red sauce pasta.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Main Course",
+    "name": "Scallop Milanese",
+    "ar": "اسكالوب ميلانيز",
+    "price": "590",
+    "desc": "Veal with arugula, parmesan, cherry tomato, balsamic & roasted potatoes.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Le Gourmet",
+    "name": "Surf & Turf",
+    "ar": "سيرف اند تيرف",
+    "price": "1099",
+    "desc": "Grilled beef fillet with jumbo shrimp & pesto sauce pasta.",
+    "img": "dish-gourmet.jpg",
+    "badge": "CHEF"
+  },
+  {
+    "cat": "Le Gourmet",
+    "name": "Salmon Paupiette",
+    "ar": "سالمون بوبييت",
+    "price": "1099",
+    "desc": "Rolled Norwegian smoked salmon stuffed with shrimp & fish, spaghetti aglio e olio.",
+    "img": "dish-gourmet.jpg",
+    "badge": "CHEF"
+  },
+  {
+    "cat": "Le Gourmet",
+    "name": "Grilled Shrimp & Salmon",
+    "ar": "جريلد شريمب اند سالمون",
+    "price": "1270",
+    "desc": "Grilled fresh salmon with jumbo shrimp, creamy spinach sauce & sautéed veg.",
+    "img": "dish-gourmet.jpg",
+    "badge": "CHEF"
+  },
+  {
+    "cat": "Le Gourmet",
+    "name": "Grilled Rib-Eye",
+    "ar": "جريلد ريب اي",
+    "price": "1220",
+    "desc": "Ribeye grilled with mushroom sauce, sautéed veg & mashed potatoes.",
+    "img": "dish-gourmet.jpg",
+    "badge": "CHEF"
+  },
+  {
+    "cat": "Le Gourmet",
+    "name": "Paella Seafood",
+    "ar": "بايلا سي فود",
+    "price": "1180",
+    "desc": "Grilled shrimp with risotto rice, rich in shrimp & calamari.",
+    "img": "dish-gourmet.jpg",
+    "badge": "CHEF"
+  },
+  {
+    "cat": "Pasta",
+    "name": "Spaghetti Pizziola",
+    "ar": "اسباغتي بيتزيولا",
+    "price": "322",
+    "desc": "Spaghetti, tomato sauce, olives, colored peppers & mushroom.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Pasta",
+    "name": "Linguine Shredded Beef",
+    "ar": "لنجويني شريدد بيف",
+    "price": "427",
+    "desc": "Linguine with demi-glace, shredded meat & mushrooms.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Pasta",
+    "name": "Pasta Two Face",
+    "ar": "باستا تو فيس",
+    "price": "315",
+    "desc": "Mixed pasta with red sauce & pesto sauce.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Pasta",
+    "name": "Linguine Chicken Mushroom",
+    "ar": "لنجويني تشيكن مشروم",
+    "price": "305",
+    "desc": "Pasta with chicken, mushroom & white sauce.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Pasta",
+    "name": "Pasta Bolognese",
+    "ar": "باستا بولونيز",
+    "price": "285",
+    "desc": "Pasta with minced meat, red sauce & olive oil.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Pasta",
+    "name": "Pasta Chicken Cajun",
+    "ar": "باستا تشيكن كاجون",
+    "price": "350",
+    "desc": "Pasta with Cajun spices, colored peppers & pink sauce.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Pasta",
+    "name": "Chicken Jalapeno Pasta",
+    "ar": "تشيكن هالبينو باستا",
+    "price": "347",
+    "desc": "Rosé sauce with fried chicken, jalapeño & parmesan.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Pasta",
+    "name": "Negresco",
+    "ar": "نجرسكو",
+    "price": "348",
+    "desc": "Pasta with chicken, mushroom & white sauce.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Pasta",
+    "name": "Pasta Shrimp Cajun",
+    "ar": "باستا شريمب كاجون",
+    "price": "415",
+    "desc": "Cajun shrimp, colored peppers & pink sauce.",
+    "img": "dish-main.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Molten Cake",
+    "ar": "مولتن كيك",
+    "price": "182",
+    "desc": "Warm chocolate cake with a flowing molten center.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Cheesecake",
+    "ar": "تشيز كيك",
+    "price": "169",
+    "desc": "Classic creamy cheesecake.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Brownie Cake",
+    "ar": "براونيز",
+    "price": "166",
+    "desc": "Rich fudgy chocolate brownie.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Fruit Salad",
+    "ar": "فروت سلاد",
+    "price": "176",
+    "desc": "Fresh seasonal fruit medley.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Ice Cream (3 scoops)",
+    "ar": "ايس كريم",
+    "price": "167",
+    "desc": "Three scoops of your choice.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Waffle Chocolate",
+    "ar": "وافل شوكليت",
+    "price": "165",
+    "desc": "Belgian waffle drizzled with chocolate.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Waffle Lotus",
+    "ar": "وافل لوتس",
+    "price": "180",
+    "desc": "Waffle with Lotus Biscoff spread.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Waffle Caramel",
+    "ar": "وافل كراميل",
+    "price": "165",
+    "desc": "Waffle with golden caramel sauce.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Waffle Honey",
+    "ar": "وافل عسل",
+    "price": "165",
+    "desc": "Waffle drizzled with pure honey.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Waffle Pistachio",
+    "ar": "وافل فستق",
+    "price": "183",
+    "desc": "Waffle with creamy pistachio topping.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Waffle Mix Berries",
+    "ar": "وافل ميكس توت",
+    "price": "183",
+    "desc": "Waffle with assorted fresh berries.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Waffle Mix Fruits",
+    "ar": "وافل ميكس فواكه",
+    "price": "210",
+    "desc": "Waffle topped with seasonal fruits.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Crepe Chocolate",
+    "ar": "كريب شوكليت",
+    "price": "147",
+    "desc": "Thin crepe filled with chocolate.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Crepe Lotus",
+    "ar": "كريب لوتس",
+    "price": "146",
+    "desc": "Crepe with Lotus Biscoff filling.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Crepe Caramel",
+    "ar": "كريب كراميل",
+    "price": "145",
+    "desc": "Crepe with caramel filling.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Crepe Honey",
+    "ar": "كريب عسل",
+    "price": "145",
+    "desc": "Crepe drizzled with honey.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Crepe Pistachio",
+    "ar": "كريب فستق",
+    "price": "154",
+    "desc": "Crepe with pistachio spread.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Crepe Mix Berries",
+    "ar": "كريب ميكس توت",
+    "price": "154",
+    "desc": "Crepe filled with fresh berries.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Crepe Mix Fruits",
+    "ar": "كريب ميكس فواكه",
+    "price": "163",
+    "desc": "Crepe with seasonal fruit medley.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Pancake Chocolate",
+    "ar": "بان كيك شوكليت",
+    "price": "146",
+    "desc": "Fluffy pancakes with chocolate.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Pancake Lotus",
+    "ar": "بان كيك لوتس",
+    "price": "155",
+    "desc": "Pancakes with Lotus Biscoff.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Pancake Caramel",
+    "ar": "بان كيك كراميل",
+    "price": "154",
+    "desc": "Pancakes with caramel sauce.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Pancake Honey",
+    "ar": "بان كيك عسل",
+    "price": "148",
+    "desc": "Pancakes with honey drizzle.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Pancake Pistachio",
+    "ar": "بان كيك فستق",
+    "price": "156",
+    "desc": "Pancakes with pistachio cream.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Pancake Mix Berries",
+    "ar": "بان كيك ميكس توت",
+    "price": "156",
+    "desc": "Pancakes with fresh berry mix.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Desserts",
+    "name": "Pancake Mix Fruits",
+    "ar": "بان كيك ميكس فواكه",
+    "price": "167",
+    "desc": "Pancakes with seasonal fruits.",
+    "img": "dish-dessert.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Hot Chocolate",
+    "ar": "هوت شوكليت",
+    "price": "165 - 199",
+    "desc": "Rich, silky hot chocolate.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "White Hot Chocolate",
+    "ar": "هوت شوكليت وايت",
+    "price": "163 - 195",
+    "desc": "Creamy white chocolate beverage.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Tea",
+    "ar": "شاي",
+    "price": "76",
+    "desc": "Classic black tea.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Green Tea",
+    "ar": "شاي اخضر",
+    "price": "90",
+    "desc": "Steeped green tea leaves.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Tea with Mint",
+    "ar": "شاي نعناع",
+    "price": "88",
+    "desc": "Tea infused with fresh mint.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Tea with Milk",
+    "ar": "شاي بلبن",
+    "price": "97",
+    "desc": "Creamy milk tea.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Kettle Tea",
+    "ar": "شاي براد",
+    "price": "128",
+    "desc": "Full kettle tea, brewed strong.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Apple Cider",
+    "ar": "سيدر تفاح",
+    "price": "158 - 184",
+    "desc": "Warm spiced apple cider.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Pineapple Cider",
+    "ar": "سيدر أناناس",
+    "price": "158 - 182",
+    "desc": "Tropical warm pineapple cider.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Magic Drink",
+    "ar": "ماجيك درينك",
+    "price": "158 - 182",
+    "desc": "Anise, lemon, cinnamon, honey & mint blend.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Anise",
+    "ar": "ينسون",
+    "price": "93",
+    "desc": "Soothing anise infusion.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Hot Mint",
+    "ar": "نعناع",
+    "price": "93",
+    "desc": "Fresh hot mint tea.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Ginger",
+    "ar": "زنجبيل",
+    "price": "93",
+    "desc": "Warming ginger drink.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Cinnamon with Milk",
+    "ar": "قرفة بلبن",
+    "price": "123",
+    "desc": "Cinnamon brewed in warm milk.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Hibiscus",
+    "ar": "كركديه",
+    "price": "84",
+    "desc": "Refreshing hibiscus tea.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Sahlab",
+    "ar": "سحلب",
+    "price": "93",
+    "desc": "Classic creamy sahlab.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Sahlab Nuts",
+    "ar": "سحلب مكسرات",
+    "price": "113",
+    "desc": "Sahlab topped with mixed nuts.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Hot Drinks",
+    "name": "Sahlab Fruits",
+    "ar": "سحلب فواكه",
+    "price": "124",
+    "desc": "Sahlab with fresh fruits.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Espresso",
+    "ar": "اسبريسو",
+    "price": "99",
+    "desc": "Single shot of espresso.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Double Espresso",
+    "ar": "دبل اسبريسو",
+    "price": "136",
+    "desc": "Double shot of espresso.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Macchiato",
+    "ar": "ميكاتو",
+    "price": "136",
+    "desc": "Espresso topped with foam.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Double Macchiato",
+    "ar": "ميكاتو دبل",
+    "price": "149",
+    "desc": "Double espresso with milk foam.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "American Coffee",
+    "ar": "امريكان كوفي",
+    "price": "132 - 156",
+    "desc": "Smooth Americano.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Cappuccino",
+    "ar": "كابتشينو",
+    "price": "165 - 195",
+    "desc": "Classic Italian cappuccino.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Flat White",
+    "ar": "فلات وايت",
+    "price": "165 - 192",
+    "desc": "Velvety flat white.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Spanish Latte",
+    "ar": "سبانيش لاتيه",
+    "price": "184 - 211",
+    "desc": "Sweet condensed Spanish latte.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Latte",
+    "ar": "لاتيه",
+    "price": "165 - 195",
+    "desc": "Smooth espresso & steamed milk.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Mocha",
+    "ar": "موكاتشينو شوكليت",
+    "price": "168 - 199",
+    "desc": "Espresso with chocolate.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Mocha with Caramel",
+    "ar": "موكاتشينو كراميل",
+    "price": "171 - 199",
+    "desc": "Mocha with caramel notes.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "After Eight",
+    "ar": "افتر ايت",
+    "price": "169 - 196",
+    "desc": "Mint chocolate coffee.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Nescafe",
+    "ar": "نسكافيه",
+    "price": "144 - 166",
+    "desc": "Classic Nescafé.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Turkish Coffee",
+    "ar": "قهوة تركي سنجل",
+    "price": "131",
+    "desc": "Single Turkish coffee.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Double Turkish Coffee",
+    "ar": "قهوة تركي دبل",
+    "price": "142",
+    "desc": "Strong Turkish coffee, double.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Double French Coffee",
+    "ar": "قهوة فرنساوي دبل",
+    "price": "164",
+    "desc": "Smooth French press double.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Coffee",
+    "name": "Salted Caramel",
+    "ar": "كراميل ملح",
+    "price": "165 - 204",
+    "desc": "Salted caramel latte.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Ice Coffee",
+    "ar": "ايس كوفي",
+    "price": "175 - 215",
+    "desc": "Refreshing iced coffee.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Ice American",
+    "ar": "ايس امريكان",
+    "price": "175 - 215",
+    "desc": "Iced Americano.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Ice Mocha",
+    "ar": "ايس موكا",
+    "price": "175 - 215",
+    "desc": "Iced mocha.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Ice Latte",
+    "ar": "ايس لاتيه",
+    "price": "175 - 215",
+    "desc": "Iced latte.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Ice Cappuccino",
+    "ar": "ايس كابتشينو",
+    "price": "175 - 215",
+    "desc": "Iced cappuccino.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Ice White Mocha",
+    "ar": "ايس وايت موكا",
+    "price": "175 - 215",
+    "desc": "Iced white chocolate mocha.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Ice Spanish Latte",
+    "ar": "ايس سبانيش لاتيه",
+    "price": "175 - 215",
+    "desc": "Iced Spanish latte.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Frappuccino",
+    "ar": "فرابتشينو",
+    "price": "188 - 211",
+    "desc": "Blended coffee frappuccino.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Caramel Frappe",
+    "ar": "كراميل فرابيه",
+    "price": "188 - 211",
+    "desc": "Blended caramel frappe.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Mocha Frappe",
+    "ar": "موكا فرابيه",
+    "price": "188 - 211",
+    "desc": "Blended mocha frappe.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Snickers Frappe",
+    "ar": "سنيكرز فرابيه",
+    "price": "188 - 211",
+    "desc": "Blended Snickers-style frappe.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Lotus Frappe",
+    "ar": "لوتس فرابيه",
+    "price": "188 - 211",
+    "desc": "Blended Lotus Biscoff frappe.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Vanilla Frappe",
+    "ar": "فانيلا فرابيه",
+    "price": "188 - 211",
+    "desc": "Blended vanilla frappe.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Salted Caramel Frappe",
+    "ar": "كراميل ملح فرابيه",
+    "price": "188 - 211",
+    "desc": "Salted caramel frappe.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Chocolate Frappe",
+    "ar": "تشوكليت فرابيه",
+    "price": "188 - 211",
+    "desc": "Blended chocolate frappe.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Mango",
+    "ar": "سموزي مانجو",
+    "price": "164 - 199",
+    "desc": "Fresh mango smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Strawberry",
+    "ar": "سموزي فراولة",
+    "price": "164 - 199",
+    "desc": "Fresh strawberry smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Orange",
+    "ar": "سموزي برتقال",
+    "price": "164 - 199",
+    "desc": "Fresh orange smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Guava",
+    "ar": "سموزي جوافة",
+    "price": "164 - 199",
+    "desc": "Guava smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Lemon",
+    "ar": "سموزي ليمون",
+    "price": "164 - 199",
+    "desc": "Lemon smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Lemon Mint",
+    "ar": "سموزي ليمون نعناع",
+    "price": "164 - 199",
+    "desc": "Lemon mint smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Blueberry",
+    "ar": "سموزي بلوبيري",
+    "price": "164 - 199",
+    "desc": "Blueberry smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Raspberry",
+    "ar": "سموزي راسبيري",
+    "price": "164 - 199",
+    "desc": "Raspberry smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Mix Berry",
+    "ar": "سموزي ميكس بيري",
+    "price": "164 - 199",
+    "desc": "Mixed berries smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Kiwi",
+    "ar": "سموزي كيوي",
+    "price": "164 - 199",
+    "desc": "Kiwi smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Peach",
+    "ar": "سموزي خوخ",
+    "price": "164 - 199",
+    "desc": "Peach smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Pineapple",
+    "ar": "سموزي أناناس",
+    "price": "164 - 199",
+    "desc": "Pineapple smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Passion Fruit",
+    "ar": "سموزي باشون فروت",
+    "price": "164 - 199",
+    "desc": "Passion fruit smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Tropical",
+    "ar": "سموزي تروبيكال",
+    "price": "164 - 199",
+    "desc": "Tropical fruit smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Watermelon",
+    "ar": "سموزي بطيخ",
+    "price": "164 - 199",
+    "desc": "Seasonal watermelon smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Smoothie Cantaloupe",
+    "ar": "سموزي كنتالوب",
+    "price": "164 - 199",
+    "desc": "Seasonal cantaloupe smoothie.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Milkshake (any flavor)",
+    "ar": "ميلك شيك",
+    "price": "193 - 222",
+    "desc": "Vanilla, caramel, espresso, chocolate, strawberry, mango, banana, mixberry, blueberry, passion, peach, pistachio, cheesecake, lotus.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Yoghurt Honey",
+    "ar": "زبادي عسل",
+    "price": "172",
+    "desc": "Creamy yoghurt with honey.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Yoghurt Strawberry",
+    "ar": "زبادي فراولة",
+    "price": "172",
+    "desc": "Yoghurt with strawberry.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Yoghurt Mango",
+    "ar": "زبادي مانجو",
+    "price": "172",
+    "desc": "Yoghurt with mango.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Yoghurt Blueberry",
+    "ar": "زبادي بلوبيري",
+    "price": "172",
+    "desc": "Yoghurt with blueberry.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Yoghurt Peach",
+    "ar": "زبادي خوخ",
+    "price": "172",
+    "desc": "Yoghurt with peach.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Yoghurt Mixberry",
+    "ar": "زبادي ميكس بيري",
+    "price": "172",
+    "desc": "Yoghurt with mixed berries.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Yoghurt Passion Fruit",
+    "ar": "زبادي باشون فروت",
+    "price": "172",
+    "desc": "Yoghurt with passion fruit.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Shakes",
+    "name": "Yoghurt Raspberry",
+    "ar": "زبادي راسبيري",
+    "price": "172",
+    "desc": "Yoghurt with raspberry.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Stage Soda",
+    "ar": "صودا",
+    "price": "176 - 199",
+    "desc": "Sunshine, Sunrise, Cherry Cola, Scotch Mint or Electric Lemon.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "V.Cola",
+    "ar": "في كولا",
+    "price": "116",
+    "desc": "Refreshing cola.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Spiro Spates",
+    "ar": "سبيرو سباتس",
+    "price": "116",
+    "desc": "Sparkling lemon soda.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Soda Lemon",
+    "ar": "صودا ليمون",
+    "price": "116",
+    "desc": "Lemon soda.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Soda Orange",
+    "ar": "صودا برتقال",
+    "price": "116",
+    "desc": "Orange soda.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Soda Apple",
+    "ar": "صودا تفاح",
+    "price": "116",
+    "desc": "Apple soda.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Soda Seven",
+    "ar": "صودا سفن",
+    "price": "116",
+    "desc": "Seven Up.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Redbull",
+    "ar": "ريد بول",
+    "price": "156",
+    "desc": "Energy drink.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Sparkling Water",
+    "ar": "مياه فوارة",
+    "price": "72",
+    "desc": "Sparkling mineral water.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cold Drinks",
+    "name": "Small Water",
+    "ar": "مياه صغيرة",
+    "price": "32",
+    "desc": "Bottled still water.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cocktails",
+    "name": "Stage Mojito",
+    "ar": "موخيتو ستيدج",
+    "price": "159 - 189",
+    "desc": "Classic, pineapple, kiwi, strawberry, watermelon, passion, blueberry, peach, mixberry, raspberry or blue curaçao.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cocktails",
+    "name": "Redbull Mojito",
+    "ar": "موخيتو ريدبول",
+    "price": "192 - 244",
+    "desc": "Hummer head, classic, watermelon, tropical blueberry, kiwi, mixberry, raspberry, strawberry, pineapple, blue curaçao or passion.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Lemon",
+    "ar": "ليمون فريش",
+    "price": "120 - 144",
+    "desc": "Freshly squeezed lemon juice.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Lemon Mint",
+    "ar": "ليمون نعناع فريش",
+    "price": "132 - 153",
+    "desc": "Lemon with fresh mint.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Orange",
+    "ar": "برتقال فريش",
+    "price": "132 - 146",
+    "desc": "Fresh orange juice.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Guava",
+    "ar": "جوافة فريش",
+    "price": "132 - 146",
+    "desc": "Fresh guava juice.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Mango",
+    "ar": "مانجو فريش",
+    "price": "152 - 187",
+    "desc": "Fresh mango juice.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Strawberry",
+    "ar": "فراولة فريش",
+    "price": "151 - 185",
+    "desc": "Fresh strawberry juice.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Guava Mint",
+    "ar": "جوافة بالنعناع",
+    "price": "132 - 146",
+    "desc": "Guava with fresh mint.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Guava Milk",
+    "ar": "جوافة باللبن",
+    "price": "132 - 146",
+    "desc": "Creamy guava with milk.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Kiwi",
+    "ar": "كيوي فريش",
+    "price": "151 - 185",
+    "desc": "Fresh kiwi juice.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Banana, Milk & Honey",
+    "ar": "موز باللبن والعسل",
+    "price": "151 - 185",
+    "desc": "Banana blended with milk & honey.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Fresh Juice",
+    "name": "Fresh Watermelon",
+    "ar": "بطيخ موسمي",
+    "price": "151 - 185",
+    "desc": "Seasonal watermelon juice.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cocktails",
+    "name": "Florida",
+    "ar": "فلوريدا",
+    "price": "172 - 198",
+    "desc": "Mango, strawberry & guava blend.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cocktails",
+    "name": "Mango Peach",
+    "ar": "مانجو بيتش",
+    "price": "172 - 198",
+    "desc": "Mango, peach, vanilla ice cream & milk.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cocktails",
+    "name": "Relax",
+    "ar": "ريلاكس",
+    "price": "172 - 198",
+    "desc": "Orange, guava, fresh mint & honey.",
+    "img": "dessert-display.jpg"
+  },
+  {
+    "cat": "Cocktails",
+    "name": "Stage Cocktail VIP",
+    "ar": "ستيدج كوكتيل",
+    "price": "192 - 225",
+    "desc": "Avocado, arugula, banana, kiwi, honey & milk.",
+    "img": "dessert-display.jpg",
+    "badge": "VIP"
+  }
+]
